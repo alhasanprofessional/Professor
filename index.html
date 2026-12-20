@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>Rafi Al Hasan — Civil Engineer | Model | Creative Explorer</title>
+  <meta name="description" content="Rafi Al Hasan — Civil Engineer, Model & Creative Explorer. Connect via phone, WhatsApp, email, or save contact directly." />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="Rafi Al Hasan — Digital Business Card" />
+  <meta property="og:description" content="Civil Engineer | Model | Creative Explorer. Tap to connect, call, message, or save contact." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:image" content="https://alhasanprofessional.github.io/Professor/photo.jpg.jpeg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rafi Al Hasan — Digital Business Card" />
+  <meta name="twitter:description" content="Civil Engineer | Model | Creative Explorer. Tap to connect, call, message, or save contact." />
+  <meta name="twitter:image" content="https://alhasanprofessional.github.io/Professor/photo.jpg.jpeg" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2314b8a6'/%3E%3Cstop offset='100%25' stop-color='%23f5c542'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0f14'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='system-ui,sans-serif' font-size='24' font-weight='700' fill='%23f8fafc'%3EAH%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Font: Poppins with system-ui fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --bg-elevated: rgba(20, 27, 36, 0.72);
+      --bg-card-hover: rgba(28, 38, 50, 0.85);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-accent: rgba(20, 184, 166, 0.35);
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --teal: #14b8a6;
+      --teal-soft: rgba(20, 184, 166, 0.14);
+      --gold: #f5c542;
+      --gold-soft: rgba(245, 197, 66, 0.14);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      --radius: 20px;
+      --radius-sm: 14px;
+      --font: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: var(--font);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 8%, rgba(20, 184, 166, 0.16), transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(245, 197, 66, 0.11), transparent 38%),
+        radial-gradient(circle at 50% 85%, rgba(20, 184, 166, 0.08), transparent 48%);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding: 20px 16px calc(96px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Glassmorphism Card */
+    .card {
+      background: var(--bg-elevated);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--teal);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(20, 184, 166, 0.35), transparent);
+    }
+
+    /* Scroll & Load Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      text-align: center;
+      padding: 28px 20px 24px;
+      overflow: hidden;
+    }
+
+    .share-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 500;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .share-btn:hover,
+    .share-btn:focus-visible {
+      background: var(--teal-soft);
+      border-color: var(--border-accent);
+      outline: none;
+    }
+
+    .share-btn:active {
+      transform: scale(0.96);
+    }
+
+    .avatar-wrap {
+      width: 124px;
+      height: 124px;
+      margin: 6px auto 16px;
+      padding: 4px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--teal), var(--gold));
+      box-shadow:
+        0 0 28px rgba(20, 184, 166, 0.38),
+        0 0 42px rgba(245, 197, 66, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #131b24;
+      border: 3px solid var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .avatar-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      background: linear-gradient(145deg, #12242c, #1b2230);
+    }
+
+    .hero h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .hero .tagline {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 400;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    /* QUICK ACTION BUTTONS */
+    .quick-actions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .qa-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 14px 8px;
+      border-radius: 18px;
+      background: var(--bg-elevated);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--text);
+      transition: transform 0.18s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .qa-btn:hover,
+    .qa-btn:focus-visible {
+      background: var(--bg-card-hover);
+      border-color: var(--border-accent);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .qa-btn:active {
+      transform: scale(0.96);
+    }
+
+    .qa-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--teal-soft);
+      color: var(--teal);
+    }
+
+    .qa-btn.gold .qa-icon {
+      background: var(--gold-soft);
+      color: var(--gold);
+    }
+
+    /* CONTACT SECTION */
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .contact-item:hover,
+    .contact-item:focus-visible {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: var(--border-accent);
+      transform: translateX(2px);
+      outline: none;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .contact-value {
+      display: block;
+      font-size: 0.93rem;
+      font-weight: 500;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+
+    /* SOCIAL MEDIA SECTION */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .social-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 18px 10px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.8rem;
+      font-weight: 500;
+      transition: transform 0.18s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .social-btn:hover,
+    .social-btn:focus-visible {
+      background: var(--teal-soft);
+      border-color: var(--border-accent);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .social-btn:active {
+      transform: scale(0.96);
+    }
+
+    .social-btn svg {
+      width: 28px;
+      height: 28px;
+      color: var(--teal);
+    }
+
+    /* EXPERIENCE TIMELINE */
+    .timeline {
+      position: relative;
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 6px;
+      bottom: 6px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--teal), var(--gold));
+      border-radius: 2px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -21px;
+      top: 18px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 2px solid var(--bg);
+      box-shadow: 0 0 10px rgba(245, 197, 66, 0.6);
+    }
+
+    .exp-role {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .exp-dept {
+      font-size: 0.85rem;
+      color: var(--teal);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .exp-company {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* MODELING SECTION */
+    .modeling-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .modeling-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, rgba(245, 197, 66, 0.1), rgba(20, 184, 166, 0.08));
+      border: 1px solid rgba(245, 197, 66, 0.25);
+      font-weight: 600;
+      font-size: 1rem;
+      color: #ffffff;
+    }
+
+    .modeling-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(245, 197, 66, 0.35);
+    }
+
+    /* CHIPS (Skills & Interests) */
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      font-size: 0.83rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .chip-skill {
+      border-color: rgba(20, 184, 166, 0.25);
+      background: rgba(20, 184, 166, 0.08);
+    }
+
+    /* UPCOMING COURSES GRID */
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .course-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .course-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .course-emoji {
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+
+    .course-badge {
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(245, 197, 66, 0.3);
+    }
+
+    .course-name {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    /* FOOTER */
+    .footer {
+      text-align: center;
+      padding: 10px 0 6px;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    .footer strong {
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    /* STICKY MOBILE BOTTOM BAR */
+    .sticky-bar {
+      position: fixed;
+      left: 50%;
+      bottom: calc(12px + env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      width: calc(100% - 24px);
+      max-width: 460px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding: 8px;
+      border-radius: 20px;
+      background: rgba(13, 18, 25, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+      z-index: 50;
+    }
+
+    .sticky-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 8px;
+      border-radius: 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .sticky-btn.primary {
+      background: linear-gradient(135deg, var(--teal), #0d9488);
+      color: #041210;
+    }
+
+    .sticky-btn.gold {
+      background: linear-gradient(135deg, var(--gold), #e5b228);
+      color: #161103;
+    }
+
+    .sticky-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* TOAST NOTIFICATION */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(86px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(12px);
+      background: #131c26;
+      color: #ffffff;
+      border: 1px solid var(--border-accent);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 60;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 380px) {
+      .courses-grid {
+        grid-template-columns: 1fr;
+      }
+      .quick-actions {
+        gap: 8px;
+      }
+      .qa-btn {
+        padding: 12px 4px;
+        font-size: 0.7rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .qa-btn,
+      .social-btn,
+      .contact-item,
+      .share-btn,
+      .sticky-btn,
+      .toast {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" id="app">
+    <!-- 1. HERO SECTION -->
+    <section class="card hero reveal" aria-label="Profile Header">
+      <button type="button" class="share-btn" id="shareBtn" aria-label="Share this digital business card">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+        </svg>
+        <span>Share</span>
+      </button>
+
+      <div class="avatar-wrap" id="avatarWrap">
+        <div class="avatar-inner" id="avatarInner"></div>
+      </div>
+
+      <h1 id="profileName"></h1>
+      <p class="tagline" id="profileTagline"></p>
+    </section>
+
+    <!-- 2. QUICK ACTION BUTTONS -->
+    <nav class="quick-actions reveal" aria-label="Quick Actions">
+      <a class="qa-btn" id="qaCall" href="#" aria-label="Call primary phone number">
+        <span class="qa-icon">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </span>
+        <span>Call</span>
+      </a>
+
+      <a class="qa-btn" id="qaWhatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Message on WhatsApp">
+        <span class="qa-icon">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+        </span>
+        <span>WhatsApp</span>
+      </a>
+
+      <a class="qa-btn" id="qaEmail" href="#" aria-label="Send an email">
+        <span class="qa-icon">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </span>
+        <span>Email</span>
+      </a>
+
+      <button type="button" class="qa-btn gold" id="qaSave" aria-label="Save contact as vCard">
+        <span class="qa-icon">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <line x1="19" y1="8" x2="19" y2="14"></line>
+            <line x1="22" y1="11" x2="16" y2="11"></line>
+          </svg>
+        </span>
+        <span>Save</span>
+      </button>
+    </nav>
+
+    <!-- 3. CONTACT SECTION -->
+    <section class="card reveal" aria-labelledby="heading-contact">
+      <h2 class="section-title" id="heading-contact">Contact</h2>
+      <div class="contact-list" id="contactList"></div>
+    </section>
+
+    <!-- 4. SOCIAL MEDIA SECTION -->
+    <section class="card reveal" aria-labelledby="heading-social">
+      <h2 class="section-title" id="heading-social">Social Media</h2>
+      <div class="social-grid" id="socialGrid"></div>
+    </section>
+
+    <!-- 5. EXPERIENCE SECTION -->
+    <section class="card reveal" aria-labelledby="heading-experience">
+      <h2 class="section-title" id="heading-experience">Experience</h2>
+      <div class="timeline" id="experienceList"></div>
+    </section>
+
+    <!-- 6. EDUCATION SECTION -->
+    <section class="card reveal" aria-labelledby="heading-education">
+      <h2 class="section-title" id="heading-education">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="exp-role">BSc in Civil Engineering</div>
+          <div class="exp-dept">Ahsanullah University of Science and Technology</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MODELING SECTION -->
+    <section class="card reveal" aria-labelledby="heading-modeling">
+      <h2 class="section-title" id="heading-modeling">Modeling</h2>
+      <div class="modeling-list" id="modelingList"></div>
+    </section>
+
+    <!-- 8. SKILLS SECTION -->
+    <section class="card reveal" aria-labelledby="heading-skills">
+      <h2 class="section-title" id="heading-skills">Skills</h2>
+      <div class="chips" id="skillsList"></div>
+    </section>
+
+    <!-- 9. UPCOMING COURSES SECTION -->
+    <section class="card reveal" aria-labelledby="heading-courses">
+      <h2 class="section-title" id="heading-courses">Upcoming Courses</h2>
+      <div class="courses-grid" id="coursesGrid"></div>
+    </section>
+
+    <!-- 10. INTERESTS SECTION -->
+    <section class="card reveal" aria-labelledby="heading-interests">
+      <h2 class="section-title" id="heading-interests">Interests</h2>
+      <div class="chips" id="interestsList"></div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="footer reveal">
+      <p><strong>Tap. Connect. Collaborate.</strong> &bull; &copy; <span id="currentYear"></span> <span id="footerName"></span></p>
+    </footer>
+  </main>
+
+  <!-- STICKY MOBILE BOTTOM BAR -->
+  <div class="sticky-bar" role="navigation" aria-label="Sticky Quick Actions">
+    <a class="sticky-btn primary" id="stickyCall" href="#" aria-label="Call now">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>Call</span>
+    </a>
+
+    <a class="sticky-btn" id="stickyWhatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+
+    <button type="button" class="sticky-btn gold" id="stickySave" aria-label="Save Contact">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+        <polyline points="17 21 17 13 7 13 7 21"></polyline>
+        <polyline points="7 3 7 8 15 8"></polyline>
+      </svg>
+      <span>Save Contact</span>
+    </button>
+  </div>
+
+  <!-- TOAST MESSAGE -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Link copied</div>
+
+  <!-- EDIT YOUR NAME, PHOTO AND SOCIAL LINKS HERE -->
+  <script>
+    // EDIT YOUR NAME, PHOTO AND SOCIAL LINKS HERE
+    const CONFIG = {
+      name: "Rafi Al Hasan",
+      tagline: "Civil Engineer | Model | Creative Explorer",
+      photo: "photo.jpg.jpeg",   // if the image fails to load, show a circular avatar with the name's initials
+      phones: ["+8801760344587", "+8801577811802"],
+      email: "alhasanprofessional@gmail.com",
+      whatsapp: "https://wa.me/8801760344587",
+      facebook: "https://www.facebook.com/share/1FCipi1kYo/",
+      instagram: "https://www.instagram.com/its_al_hasan?bqrl=cGh6a2Z3dHFveXBu",
+      experience: [
+        { role: "Junior Executive Engineer", dept: "Civil Department", company: "GH Development Ltd." }
+      ],
+      modeling: ["Bidayah"],
+      skills: ["Driving", "Racing Bike", "Playing Guitar", "Playing Tabla", "Communication", "Construction Management"],
+      courses: ["IELTS", "Spoken English & Communication", "Presentation Skills", "Learning Japanese", "Web Development"],
+      interests: ["Playing Football", "Badminton", "Riding Car & Bike", "Hiking", "Adventure", "Singing", "Reading Novels", "Writing Books", "Tourism"]
+    };
+
+    (function initCard() {
+      "use strict";
+
+      const ICONS = {
+        phone: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>',
+        whatsapp: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>',
+        email: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>',
+        facebook: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>',
+        instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>'
+      };
+
+      const COURSE_EMOJIS = {
+        "ielts": "🎓",
+        "spoken english": "🗣️",
+        "presentation": "🎤",
+        "japanese": "🇯🇵",
+        "web development": "💻"
+      };
+
+      const INTEREST_EMOJIS = {
+        "football": "⚽",
+        "badminton": "🏸",
+        "car": "🏍️",
+        "bike": "🏍️",
+        "hiking": "🥾",
+        "adventure": "🧭",
+        "singing": "🎤",
+        "novel": "📖",
+        "book": "📖",
+        "writing": "✍️",
+        "tourism": "✈️"
+      };
+
+      function getInitials(name) {
+        return name
+          .trim()
+          .split(/\s+/)
+          .slice(0, 2)
+          .map(function (part) { return part.charAt(0).toUpperCase(); })
+          .join("") || "A";
+      }
+
+      function matchEmoji(text, map, fallback) {
+        const lower = text.toLowerCase();
+        for (const key in map) {
+          if (lower.includes(key)) return map[key];
+        }
+        return fallback;
+      }
+
+      function createEl(tag, className, text) {
+        const el = document.createElement(tag);
+        if (className) el.className = className;
+        if (text !== undefined) el.textContent = text;
+        return el;
+      }
+
+      // 1. Render Hero
+      document.title = CONFIG.name + " — " + CONFIG.tagline;
+      document.getElementById("profileName").textContent = CONFIG.name;
+      document.getElementById("profileTagline").textContent = CONFIG.tagline;
+      document.getElementById("footerName").textContent = CONFIG.name;
+      document.getElementById("currentYear").textContent = String(new Date().getFullYear());
+
+      const avatarInner = document.getElementById("avatarInner");
+      const showInitials = function () {
+        avatarInner.innerHTML = "";
+        avatarInner.appendChild(createEl("div", "avatar-fallback", getInitials(CONFIG.name)));
+      };
+
+      if (CONFIG.photo) {
+        const img = document.createElement("img");
+        img.className = "avatar-img";
+        img.src = CONFIG.photo;
+        img.alt = CONFIG.name + " profile photo";
+        img.loading = "eager";
+        img.onerror = showInitials;
+        avatarInner.appendChild(img);
+      } else {
+        showInitials();
+      }
+
+      // 2. Wire Quick Action & Sticky Bar Links
+      const primaryPhone = CONFIG.phones[0] || "";
+      document.getElementById("qaCall").href = "tel:" + primaryPhone;
+      document.getElementById("qaWhatsapp").href = CONFIG.whatsapp;
+      document.getElementById("qaEmail").href = "mailto:" + CONFIG.email;
+
+      document.getElementById("stickyCall").href = "tel:" + primaryPhone;
+      document.getElementById("stickyWhatsapp").href = CONFIG.whatsapp;
+
+      // 3. Render Contact Section
+      const contactList = document.getElementById("contactList");
+      CONFIG.phones.forEach(function (phone, idx) {
+        const a = createEl("a", "contact-item");
+        a.href = "tel:" + phone;
+        a.setAttribute("aria-label", "Call " + phone);
+        const icon = createEl("span", "contact-icon");
+        icon.innerHTML = ICONS.phone;
+        const meta = createEl("span", "contact-meta");
+        meta.appendChild(createEl("span", "contact-label", idx === 0 ? "Phone (Primary)" : "Phone (Secondary)"));
+        meta.appendChild(createEl("span", "contact-value", phone));
+        a.append(icon, meta);
+        contactList.appendChild(a);
+      });
+
+      (function renderWhatsAppRow() {
+        const a = createEl("a", "contact-item");
+        a.href = CONFIG.whatsapp;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.setAttribute("aria-label", "Chat on WhatsApp");
+        const icon = createEl("span", "contact-icon");
+        icon.innerHTML = ICONS.whatsapp;
+        const meta = createEl("span", "contact-meta");
+        meta.appendChild(createEl("span", "contact-label", "WhatsApp"));
+        meta.appendChild(createEl("span", "contact-value", "Message on WhatsApp"));
+        a.append(icon, meta);
+        contactList.appendChild(a);
+      })();
+
+      (function renderEmailRow() {
+        const a = createEl("a", "contact-item");
+        a.href = "mailto:" + CONFIG.email;
+        a.setAttribute("aria-label", "Email " + CONFIG.email);
+        const icon = createEl("span", "contact-icon");
+        icon.innerHTML = ICONS.email;
+        const meta = createEl("span", "contact-meta");
+        meta.appendChild(createEl("span", "contact-label", "Email"));
+        meta.appendChild(createEl("span", "contact-value", CONFIG.email));
+        a.append(icon, meta);
+        contactList.appendChild(a);
+      })();
+
+      // 4. Render Social Media Section
+      const socialGrid = document.getElementById("socialGrid");
+      const socials = [
+        { name: "Facebook", url: CONFIG.facebook, icon: ICONS.facebook },
+        { name: "Instagram", url: CONFIG.instagram, icon: ICONS.instagram },
+        { name: "WhatsApp", url: CONFIG.whatsapp, icon: ICONS.whatsapp }
+      ];
+      socials.forEach(function (item) {
+        const a = createEl("a", "social-btn");
+        a.href = item.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.setAttribute("aria-label", "Open " + item.name + " in a new tab");
+        a.innerHTML = item.icon;
+        a.appendChild(createEl("span", "", item.name));
+        socialGrid.appendChild(a);
+      });
+
+      // 5. Render Experience Section
+      const expList = document.getElementById("experienceList");
+      CONFIG.experience.forEach(function (exp) {
+        const item = createEl("div", "timeline-item");
+        item.appendChild(createEl("div", "exp-role", exp.role));
+        item.appendChild(createEl("div", "exp-dept", exp.dept));
+        item.appendChild(createEl("div", "exp-company", exp.company));
+        expList.appendChild(item);
+      });
+
+      // 6. Render Modeling Section
+      const modelingList = document.getElementById("modelingList");
+      CONFIG.modeling.forEach(function (brand) {
+        const row = createEl("div", "modeling-item");
+        row.appendChild(createEl("span", "", brand));
+        row.appendChild(createEl("span", "modeling-badge", "Model"));
+        modelingList.appendChild(row);
+      });
+
+      // 7. Render Skills Section
+      const skillsList = document.getElementById("skillsList");
+      CONFIG.skills.forEach(function (skill) {
+        skillsList.appendChild(createEl("span", "chip chip-skill", skill));
+      });
+
+      // 8. Render Upcoming Courses Section
+      const coursesGrid = document.getElementById("coursesGrid");
+      CONFIG.courses.forEach(function (course) {
+        const card = createEl("div", "course-card");
+        const top = createEl("div", "course-top");
+        top.appendChild(createEl("span", "course-emoji", matchEmoji(course, COURSE_EMOJIS, "📘")));
+        top.appendChild(createEl("span", "course-badge", "Upcoming"));
+        card.append(top, createEl("div", "course-name", course));
+        coursesGrid.appendChild(card);
+      });
+
+      // 9. Render Interests Section
+      const interestsList = document.getElementById("interestsList");
+      CONFIG.interests.forEach(function (interest) {
+        const emoji = matchEmoji(interest, INTEREST_EMOJIS, "✨");
+        interestsList.appendChild(createEl("span", "chip", emoji + " " + interest));
+      });
+
+      // vCard 3.0 Generator & Download
+      function downloadVCard() {
+        const parts = CONFIG.name.trim().split(/\s+/);
+        const firstName = parts[0] || CONFIG.name;
+        const lastName = parts.slice(1).join(" ");
+        const primaryExp = CONFIG.experience[0] || {};
+        const lines = [
+          "BEGIN:VCARD",
+          "VERSION:3.0",
+          "N:" + lastName + ";" + firstName + ";;;",
+          "FN:" + CONFIG.name,
+          primaryExp.company ? "ORG:" + primaryExp.company : "",
+          primaryExp.role ? "TITLE:" + primaryExp.role : "",
+          CONFIG.phones[0] ? "TEL;TYPE=CELL:" + CONFIG.phones[0] : "",
+          CONFIG.phones[1] ? "TEL;TYPE=CELL:" + CONFIG.phones[1] : "",
+          CONFIG.email ? "EMAIL;TYPE=INTERNET:" + CONFIG.email : "",
+          "URL:" + window.location.href,
+          "END:VCARD"
+        ].filter(Boolean);
+
+        const blob = new Blob([lines.join("\r\n")], { type: "text/vcard;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = CONFIG.name.trim().replace(/\s+/g, "_") + ".vcf";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      }
+
+      document.getElementById("qaSave").addEventListener("click", downloadVCard);
+      document.getElementById("stickySave").addEventListener("click", downloadVCard);
+
+      // Toast helper
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2200);
+      }
+
+      // Share Button (Web Share API with Clipboard Fallback)
+      document.getElementById("shareBtn").addEventListener("click", async function () {
+        const shareData = {
+          title: CONFIG.name,
+          text: CONFIG.name + " — " + CONFIG.tagline,
+          url: window.location.href
+        };
+
+        if (navigator.share) {
+          try {
+            await navigator.share(shareData);
+            return;
+          } catch (err) {
+            if (err && err.name === "AbortError") return;
+          }
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(window.location.href);
+            showToast("Link copied");
+            return;
+          } catch (_) {
+            // Fall through to legacy copy
+          }
+        }
+
+        const temp = document.createElement("textarea");
+        temp.value = window.location.href;
+        temp.setAttribute("readonly", "");
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand("copy");
+          showToast("Link copied");
+        } catch (_) {
+          showToast("Copy link from address bar");
+        }
+        document.body.removeChild(temp);
+      });
+
+      // Scroll / Load Reveal via IntersectionObserver
+      const revealEls = document.querySelectorAll(".reveal");
+      const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      if (reduceMotion || !("IntersectionObserver" in window)) {
+        revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+      } else {
+        const observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: "0px 0px -20px 0px" });
+
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+    })();
+  </script>
+</body>
+</html>
